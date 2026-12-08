@@ -125,4 +125,3 @@ haxelib run lime build android
 - **Graffiti Groovin' Original Team** — 原版 Mod 美术、音乐、谱面与核心玩法
 - **Shadow Mario & Psych Engine Team** — Psych Engine `0.5.2h` 引擎底座
 - **AnDevGo / MAJigsaw77** — [`linc_luajit_largs`](https://github.com/AnDevGo/linc_luajit_largs) / `hxluajit` / `hxvlc`
-- **PARevamped / Crossed Out NM** — 移动端触屏布局与闪避按键交互参考

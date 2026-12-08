@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pause_btn.png">
+  <SubTexture name="idle0000" x="2" y="105" width="98" height="98" frameX="-7" frameY="-7" frameWidth="112" frameHeight="112" />
+  <SubTexture name="idle0001" x="102" y="105" width="98" height="98" frameX="-7" frameY="-7" frameWidth="112" frameHeight="112" />
+  <SubTexture name="idle0002" x="2" y="205" width="98" height="98" frameX="-7" frameY="-7" frameWidth="112" frameHeight="112" />
+  <SubTexture name="idle0003" x="102" y="205" width="98" height="98" frameX="-7" frameY="-7" frameWidth="112" frameHeight="112" />
+  <SubTexture name="pressed0000" x="2" y="305" width="98" height="98" frameX="-7" frameY="-7" frameWidth="112" frameHeight="112" />
+  <SubTexture name="pressed0001" x="2" y="405" width="91" height="91" frameX="-11" frameY="-11" frameWidth="112" frameHeight="112" />
+  <SubTexture name="pressed0002" x="95" y="405" width="86" height="86" frameX="-13" frameY="-13" frameWidth="112" frameHeight="112" />
+  <SubTexture name="pressed0003" x="105" y="2" width="94" height="94" frameX="-9" frameY="-9" frameWidth="112" frameHeight="112" />
+  <SubTexture name="pressed0004" x="2" y="2" width="101" height="101" frameX="-6" frameY="-6" frameWidth="112" frameHeight="112" />
+  <SubTexture name="pressed0005" x="102" y="305" width="98" height="98" frameX="-7" frameY="-7" frameWidth="112" frameHeight="112" />
+</TextureAtlas>

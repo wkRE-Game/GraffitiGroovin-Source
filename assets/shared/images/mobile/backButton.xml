@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="backButton.png">
+  <SubTexture name="back0000" x="258" y="240" width="252" height="224" frameX="-22" frameY="-23" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0001" x="508" y="468" width="249" height="216" frameX="-24" frameY="-27" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0002" x="512" y="240" width="244" height="209" frameX="-26" frameY="-31" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0003" x="2" y="694" width="240" height="202" frameX="-28" frameY="-34" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0004" x="244" y="694" width="238" height="198" frameX="-29" frameY="-36" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0005" x="484" y="694" width="238" height="197" frameX="-29" frameY="-37" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0006" x="2" y="2" width="264" height="236" frameX="-16" frameY="-17" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0007" x="268" y="2" width="260" height="232" frameX="-18" frameY="-19" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0008" x="256" y="468" width="250" height="222" frameX="-23" frameY="-24" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0009" x="2" y="240" width="254" height="226" frameX="-21" frameY="-22" frameWidth="297" frameHeight="270" />
+  <SubTexture name="back0010" x="2" y="468" width="252" height="224" frameX="-22" frameY="-23" frameWidth="297" frameHeight="270" />
+</TextureAtlas>
